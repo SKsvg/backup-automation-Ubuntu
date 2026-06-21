@@ -9,8 +9,11 @@ A shell script–based backup automation tool that:
 ## 🗂 Project Structure
 backup-automation/
 ├── backup.sh       # Script to create backups
+
 ├── restore.sh      # Script to restore backups
+
 ├── README.md       # Documentation
+
 └── logs/           # Backup and restore logs
 
 ## ⚙️ Prerequisites
