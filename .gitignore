@@ -1,0 +1,29 @@
+
+# Ignore backup archives
+*.tar.gz
+
+# Ignore log files
+*.log
+backup/
+restore.log
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore editor/IDE settings
+.vscode/
+.idea/
+
+# Ignore temporary files
+*.swp
+*.tmp
+*.bak
+
+# Ignore node_modules if you ever add JS tooling
+node_modules/
+
+# Ignore Python cache if you add Python scripts later
+__pycache__/
+*.pyc
+
